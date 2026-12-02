@@ -15,3 +15,5 @@ databaseChangeLog:
       file: classpath:db/changelog/008-broadcast-records.yaml
   - include:
       file: classpath:db/changelog/009-add-broadcast-id-to-notifications.yaml
+  - include:
+      file: classpath:db/changelog/010-extend-notifications-partitions.sql
